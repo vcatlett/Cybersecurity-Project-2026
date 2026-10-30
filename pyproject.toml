@@ -12,6 +12,8 @@ requires-python = ">=3.11"
 dependencies = [
     "myst-nb>=1.4.0",
     "numpydoc>=1.11.0",
+    "prometheus-api-client>=0.7.2",
+    "rich>=15.0.0",
     "sphinx>=9.0.4",
     "sphinx-autobuild>=2025.8.25",
     "sphinx-book-theme>=1.4.0",
