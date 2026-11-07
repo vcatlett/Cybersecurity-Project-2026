@@ -11,6 +11,7 @@ authors = [
 requires-python = ">=3.11"
 dependencies = [
     "myst-nb>=1.4.0",
+    "numpy>=2.4.6",
     "numpydoc>=1.11.0",
     "prometheus-api-client>=0.7.2",
     "rich>=15.0.0",
@@ -19,6 +20,8 @@ dependencies = [
     "sphinx-book-theme>=1.4.0",
     "sphinxcontrib-bibtex>=2.7.0",
     "sphinxcontrib-mermaid>=2.1.1",
+    "torch>=2.15.0",
+    "transformers[torch]>=5.22.2",
 ]
 
 [project.scripts]
