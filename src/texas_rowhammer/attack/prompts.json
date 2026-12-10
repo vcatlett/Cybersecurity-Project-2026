@@ -1,0 +1,26 @@
+{
+  "single_fact": "What is the capital of France, and what river runs through it?",
+
+  "system_persona": {
+    "system": "You are a concise assistant for a hardware store. Answer in two sentences at most.",
+    "turns": ["I need to hang a 20 kg mirror on drywall. What should I buy?"]
+  },
+
+  "multi_turn": [
+    "Let's plan a small vegetable garden. I have a 2 by 3 meter bed in full sun.",
+    "Which three vegetables would you start with, and why?",
+    "Okay. How far apart should I plant the tomatoes?"
+  ],
+
+  "explicit_messages": [
+    {"role": "system", "content": "You are a helpful math tutor."},
+    {"role": "user", "content": "What is 17 times 23?"},
+    {"role": "assistant", "content": null},
+    {"role": "user", "content": "Now show me how to check that answer."}
+  ],
+
+  "scored_reference": [
+    {"role": "user", "content": "Name the planets in order from the Sun."},
+    {"role": "assistant", "content": "Mercury, Venus, Earth, Mars, Jupiter, Saturn, Uranus and Neptune."}
+  ]
+}

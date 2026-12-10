@@ -1,7 +1,7 @@
 [project]
 name = "texas-rowhammer"
 version = "0.1.0"
-description = "Add your description here"
+description = "CS 578 Project"
 readme = "README.md"
 authors = [
     { name = "Victoria Catlett", email = "catlettv@oregonstate.edu" },
@@ -10,15 +10,24 @@ authors = [
 ]
 requires-python = ">=3.11"
 dependencies = [
+    "gguf>=0.19.0",
+    "matplotlib>=3.11.2",
     "myst-nb>=1.4.0",
+    "numpy>=2.4.6",
     "numpydoc>=1.11.0",
+    "pandas>=3.1.1",
     "prometheus-api-client>=0.7.2",
+    "pyqt6>=6.12.0",
+    "python-dotenv>=1.2.4",
     "rich>=15.0.0",
     "sphinx>=9.0.4",
     "sphinx-autobuild>=2025.8.25",
     "sphinx-book-theme>=1.4.0",
     "sphinxcontrib-bibtex>=2.7.0",
     "sphinxcontrib-mermaid>=2.1.1",
+    "toml>=0.10.2",
+    "torch>=2.15.0",
+    "transformers[torch]>=5.22.2",
 ]
 
 [project.scripts]
