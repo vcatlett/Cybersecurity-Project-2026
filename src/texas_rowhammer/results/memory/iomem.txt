@@ -1,0 +1,81 @@
+00000000-00000fff : Reserved
+00001000-00057fff : System RAM
+00058000-00058fff : Reserved
+00059000-0009dfff : System RAM
+0009e000-0009efff : Reserved
+0009f000-0009ffff : System RAM
+000a0000-000fffff : Reserved
+  000a0000-000bffff : PCI Bus 0000:00
+  000c0000-000ce7ff : Video ROM
+  000ce800-000d83ff : Adapter ROM
+  000d8800-000d97ff : Adapter ROM
+  000f0000-000fffff : System ROM
+00100000-ae7a3fff : System RAM
+ae7a4000-ae7cdfff : Reserved
+ae7ce000-bd0fafff : System RAM
+bd0fb000-bdc7efff : Reserved
+bdc7f000-bde7efff : ACPI Non-volatile Storage
+bde7f000-bdefefff : ACPI Tables
+bdeff000-bdefffff : System RAM
+bdf00000-bfffffff : Reserved
+c0000000-dfffffff : PCI Bus 0000:00
+  c0000000-d1ffffff : PCI Bus 0000:01
+    c0000000-cfffffff : 0000:01:00.0
+    d0000000-d1ffffff : 0000:01:00.0
+  d2000000-d30fffff : PCI Bus 0000:01
+    d2000000-d2ffffff : 0000:01:00.0
+    d3000000-d3003fff : 0000:01:00.1
+      d3000000-d3003fff : ICH HD audio
+  d3100000-d311ffff : 0000:00:1f.6
+    d3100000-d311ffff : e1000e
+  d3120000-d312ffff : 0000:00:14.0
+    d3120000-d312ffff : xhci-hcd
+  d3130000-d313ffff : 0000:00:1f.3
+  d3140000-d3143fff : 0000:00:1f.3
+    d3140000-d3143fff : ICH HD audio
+  d3144000-d3147fff : 0000:00:1f.2
+  d3148000-d3149fff : 0000:00:17.0
+    d3148000-d3149fff : ahci
+  d314a000-d314afff : 0000:00:14.2
+    d314a000-d314afff : Intel PCH thermal driver
+  d314b000-d314bfff : 0000:00:16.0
+    d314b000-d314bfff : mei_me
+  d314c000-d314c7ff : 0000:00:17.0
+    d314c000-d314c7ff : ahci
+  d314d000-d314d0ff : 0000:00:1f.4
+    d314d000-d314d0ff : i801_smbus
+  d314e000-d314e0ff : 0000:00:17.0
+    d314e000-d314e0ff : ahci
+  d314f000-d314ffff : 0000:00:16.3
+e0000000-efffffff : PCI ECAM 0000 [bus 00-ff]
+  e00fa000-e00fafff : Reserved
+  e00fd000-e00fdfff : Reserved
+fd000000-fe7fffff : PCI Bus 0000:00
+  fd000000-fdabffff : PNP0C02:00
+  fdad0000-fdadffff : PNP0C02:00
+  fdb00000-fdffffff : PNP0C02:00
+    fdc6000c-fdc6000f : iTCO_wdt
+  fe000000-fe010fff : Reserved
+  fe03d000-fe3fffff : PNP0C02:00
+fec00000-fec003ff : IOAPIC 0
+fed00000-fed003ff : HPET 0
+  fed00000-fed003ff : PNP0103:00
+fed10000-fed17fff : PNP0C02:04
+fed18000-fed18fff : PNP0C02:04
+fed19000-fed19fff : PNP0C02:04
+fed20000-fed3ffff : PNP0C02:04
+fed40000-fed44fff : 00:04 TPM
+fed45000-fed8ffff : PNP0C02:04
+fed90000-fed93fff : PNP0C02:04
+fedb0000-fedbffff : PNP0C02:03
+fedc0000-feddffff : PNP0C02:04
+fee00000-feefffff : PNP0C02:04
+ff000000-ffffffff : INT0800:00
+  ff000000-ffffffff : PNP0C02:04
+100000000-43dffffff : System RAM
+  430400000-431aa646f : Kernel code
+  431c00000-432c4ffff : Kernel rodata
+  432e00000-4332d327f : Kernel data
+  433867000-433dfffff : Kernel bss
+43e000000-43fffffff : RAM buffer
+1c00000000-1fffffffff : PCI Bus 0000:00
